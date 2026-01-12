@@ -9,7 +9,7 @@ Repository collecting the milestones completed during the course **Semantic Data
 - Deekshith Jagadeesh       k70785
 - Lavanya Nagaraj           k70822
 
-## Milestones / Projects
+## Milestones
 
 | Project | Description | Artifacts | collaborators |
 |---|---|---|---|
